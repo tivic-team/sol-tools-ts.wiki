@@ -115,6 +115,10 @@ Dentro do modal haverá o botão para gerar os gráficos, ele deverá fazer uma 
 * chartOptions (Opcional): Caso o chartOptions seja utilizado, será desnecessário passar o formGroupFilters e o registers, pois toda a construção será feita através dele. Essa opção deve ser usada quando o gráfico desejado foge ao padrão que está sendo apresentado, podendo o mesmo ser construido de formas diferentes com o estudo da biblioteca "char.js";
 * build: Último método a ser chamado que é usado para desenhar o gráfico;
 
+![image](https://github.com/tivic-team/sol-tools-ts/assets/28939424/6128c339-8c36-4c14-b89c-6f62a5dc74bf)
+
+O chart.destroy() é utilizado para que o gráfico não mantenha cache dos gráficos gerados
+
 ### Botão para imprimir o gráfico
 
 Para a ação de botão de imprimir deve-se passar o título, o cabeçalho (normalmente o headerText do valor selecionado no campo analisado, o a variável de modal que contém o formGroup e o listFilterSearch, para o ManagerModalCharts no método generatePrintFilters, fazendo com que a div grafico-printable seja populada com as informações de cabeçalho e filtros usados, e depois deve-se passar tudo para o printJs, uma biblioteca feita para imprimir uma tag HTML:
